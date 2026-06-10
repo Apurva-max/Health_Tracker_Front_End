@@ -1,16 +1,75 @@
-# React + Vite
+# Health Tracker Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern Health Tracker web application built with React and Vite that helps users monitor their daily health activities, including steps, water intake, calories, and overall fitness progress.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* User-friendly dashboard
+* Daily step tracking
+* Water intake monitoring
+* Calorie tracking
+* Progress visualization with charts
+* Health score calculation
+* Responsive design for desktop and mobile devices
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+* React.js
+* Vite
+* React Router DOM
+* Recharts
+* CSS3
+* JavaScript (ES6+)
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Clone the repository:
+
+```bash
+git clone https://github.com/Apurva-max/Health_Tracker_Front_End.git
+```
+
+Navigate to the project folder:
+
+```bash
+cd Health_Tracker_Front_End
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+## Project Structure
+
+```text
+src/
+├── components/
+├── pages/
+├── assets/
+├── App.jsx
+├── main.jsx
+```
+
+## Future Enhancements
+
+* User authentication
+* Goal setting and reminders
+* Weekly and monthly reports
+* Dark mode support
+* Data persistence using backend APIs
+
+## Author
+
+Apurva-max
+
+## License
+
+This project is developed for educational and learning purposes.
